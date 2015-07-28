@@ -1,6 +1,6 @@
 what raintank-metric does:
 
-* create backend thread that flushes the backend queue to all backends (just kairosdb now)
+* create backend thread that flushes the backend queue to all backends (which is just kairosdb now)
 
 * continuously pull out of rabbit:
    * metrics (metricDefs):
